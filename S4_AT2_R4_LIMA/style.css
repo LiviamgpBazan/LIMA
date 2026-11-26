@@ -1,0 +1,161 @@
+
+/* Configurações gerais */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f4;
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #1c3829;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Menu */
+nav {
+    background-color: #315b40;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Conteúdo */
+main {
+    width: 90%;
+    margin: auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #315b40;
+}
+
+/* Imagem principal */
+.banner {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Categorias */
+.categoria {
+    display: inline-block;
+    width: 30%;
+    margin: 1%;
+    vertical-align: top;
+}
+
+.categoria img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.categoria h3 {
+    color: #315b40;
+}
+
+/* Listas */
+li {
+    margin-bottom: 8px;
+}
+
+dt {
+    color: #315b40;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+dd {
+    margin-bottom: 10px;
+}
+
+/* Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+caption {
+    padding: 10px;
+    font-weight: bold;
+}
+
+th {
+    background-color: #315b40;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Linhas alternadas */
+tbody tr:nth-child(even) {
+    background-color: #edf3ee;
+}
+
+tfoot {
+    background-color: #dce9df;
+    font-weight: bold;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1c3829;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 600px) {
+    .categoria {
+        display: block;
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 12px;
+    }
+}
