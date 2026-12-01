@@ -1,0 +1,410 @@
+
+/* =========================================
+   ARENA PRO SPORTS
+   Identidade visual esportiva e moderna
+   ========================================= */
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #E9E6DC;
+    color: #202A30;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    padding: 0 30px;
+}
+
+/* CABEÇALHO */
+#cabecalho-principal {
+    background: linear-gradient(120deg, #102B40, #194D63);
+    color: white;
+    padding: 65px 8%;
+    margin: 0 -30px 45px;
+    border-bottom: 6px solid #247C83;
+    text-align: left;
+}
+
+#cabecalho-principal h1 {
+    font-size: 38px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+#cabecalho-principal p {
+    color: #C5D9DE;
+    font-size: 16px;
+}
+
+#cabecalho-principal hr {
+    width: 65px;
+    border: 2px solid #70B7AD;
+    margin-top: 25px;
+}
+
+/* CONTEÚDO */
+#conteudo-principal {
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* SEÇÕES */
+#conteudo-principal section {
+    background-color: #F8F7F2;
+    padding: 35px;
+    margin-bottom: 35px;
+    border-left: 5px solid #247C83;
+    border-radius: 3px;
+}
+
+/* TÍTULOS */
+h2 {
+    color: #102B40;
+    font-size: 25px;
+    margin-bottom: 15px;
+    letter-spacing: 0.3px;
+}
+
+h3 {
+    color: #247C83;
+    font-size: 18px;
+    margin: 30px 0 12px;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+/* LISTAS */
+.lista-categorias,
+.lista-ranking {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+.lista-categorias li,
+.lista-ranking li {
+    padding: 5px 0;
+}
+
+.lista-categorias > li::marker {
+    color: #247C83;
+}
+
+.lista-ranking li::marker {
+    color: #247C83;
+    font-weight: bold;
+}
+
+.sublista-categorias {
+    padding-left: 25px;
+    color: #53636B;
+}
+
+/* GLOSSÁRIO */
+.glossario-tecnico dt {
+    color: #102B40;
+    font-weight: bold;
+    margin-top: 20px;
+    border-left: 3px solid #70B7AD;
+    padding-left: 12px;
+}
+
+.glossario-tecnico dd {
+    margin: 5px 0 15px 15px;
+    color: #53636B;
+}
+
+/* TABELAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px auto;
+    background-color: #FFFFFF;
+    font-size: 14px;
+}
+
+caption {
+    color: #102B40;
+    font-size: 15px;
+    padding: 15px;
+    text-align: left;
+}
+
+thead th {
+    background-color: #102B40;
+    color: white;
+    padding: 15px 12px;
+    text-align: left;
+    font-weight: 600;
+}
+
+td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #DCE2DF;
+    vertical-align: middle;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F0F4F1;
+}
+
+tbody tr:hover {
+    background-color: #DCECE7;
+    transition: 0.2s;
+}
+
+/* CATEGORIAS */
+.celula-categoria {
+    background-color: #DCECE7;
+    color: #102B40;
+    text-align: center;
+}
+
+/* STATUS DOS PRODUTOS */
+.estoque {
+    background-color: #DCECE7;
+    color: #21624F;
+    font-weight: bold;
+    text-align: center;
+}
+
+.alerta {
+    background-color: #F5EBCF;
+    color: #80601F;
+    font-weight: bold;
+    text-align: center;
+}
+
+.esgotado {
+    background-color: #F2DEDA;
+    color: #914C43;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* TABELAS INTERNAS */
+.tabela-fornecedores-filha {
+    font-size: 13px;
+}
+
+.tabela-fornecedores-filha th {
+    background-color: #247C83;
+}
+
+.tabela-fornecedores-filha td {
+    padding: 9px;
+}
+
+/* FORMULÁRIO */
+.formulario-cadastro {
+    margin-top: 25px;
+}
+
+.grupo-campos {
+    border: 1px solid #C9D5D0;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+}
+
+.grupo-campos legend {
+    color: #247C83;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.campo-form {
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+.campo-form > label:not(.opcao-inline) {
+    display: block;
+    color: #102B40;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+/* CAMPOS DE PREENCHIMENTO */
+input,
+select,
+textarea {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    padding: 13px;
+    border: 1px solid #B9C8C2;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+    color: #202A30;
+    max-width: 100%;
+}
+
+.campo-form > input,
+.campo-form > select,
+.campo-form > textarea {
+    width: 100%;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #70B7AD;
+    border-color: #247C83;
+}
+
+/* CAMPOS EM DUPLA */
+.linha-dupla {
+    display: flex;
+    gap: 22px;
+}
+
+.linha-dupla .campo-form {
+    flex: 1;
+}
+
+/* OPÇÕES */
+.grupo-opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 25px;
+}
+
+.grupo-opcoes .opcao-inline,
+.campo-form > .opcao-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+}
+
+.opcao-inline input {
+    width: auto;
+}
+
+/* BOTÕES */
+.acoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+button {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-limpar {
+    background-color: #D9E0DC;
+    color: #263746;
+}
+
+.btn-enviar {
+    background-color: #247C83;
+    color: white;
+}
+
+.btn-limpar:hover {
+    background-color: #C3D0CA;
+}
+
+.btn-enviar:hover {
+    background-color: #102B40;
+    transform: translateY(-2px);
+}
+
+/* RODAPÉ */
+#rodape-principal {
+    background-color: #102B40;
+    color: #DCE8E6;
+    text-align: center;
+    padding: 30px;
+    margin: 45px -30px 0;
+}
+
+#rodape-principal hr {
+    border: 0;
+    border-top: 1px solid #507383;
+    width: 70%;
+    margin: 0 auto 15px;
+}
+
+#rodape-principal p {
+    margin: 0;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+
+    body {
+        padding: 0 12px;
+    }
+
+    #cabecalho-principal {
+        margin: 0 -12px 25px;
+        padding: 40px 25px;
+    }
+
+    #cabecalho-principal h1 {
+        font-size: 27px;
+    }
+
+    #conteudo-principal section {
+        padding: 20px;
+    }
+
+    .linha-dupla {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .acoes-formulario {
+        flex-direction: column;
+    }
+
+    .acoes-formulario button {
+        width: 100%;
+    }
+
+    #secao-tabela-produtos,
+    #secao-cadeia-suprimentos {
+        overflow-x: auto;
+    }
+
+    #secao-tabela-produtos table,
+    #secao-cadeia-suprimentos table {
+        min-width: 650px;
+    }
+
+    #rodape-principal {
+        margin: 25px -12px 0;
+    }
+}
+
+@media (max-width: 420px) {
+
+    #cabecalho-principal h1 {
+        font-size: 23px;
+    }
+
+    #conteudo-principal section {
+        padding: 15px;
+    }
+
+    .grupo-campos {
+        padding: 15px;
+    }
+}
